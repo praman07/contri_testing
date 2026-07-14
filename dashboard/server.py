@@ -462,6 +462,8 @@ class DashboardServer:
                 return FileResponse(str(_CRYPTOJS_FILE),
                                     media_type="application/javascript")
             from fastapi.responses import RedirectResponse
+import utils.transport
+import utils.session
             return RedirectResponse(_CRYPTOJS_CDN)
 
         @app.get("/login", response_class=HTMLResponse)
